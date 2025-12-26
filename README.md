@@ -1,4 +1,4 @@
-## Hi there 👋
+[![Delta Robotics](https://discord-live-members-count-badge.vercel.app/api/discord-members?guildId=1118775917314068501&color=ff5c00&label=Delta%20Robotics&scale=1)](https://discord.gg/Xh37xeNMAJ)
 
 <!--
 **MarkDannemiller/MarkDannemiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
